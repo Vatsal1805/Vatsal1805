@@ -1,16 +1,138 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;MERN+Stack+Specialist;AI+Integration+Enthusiast;Problem+Solver" alt="Typing SVG" />
+</div>
 
-<!--
-**Vatsal1805/Vatsal1805** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
+  
+![](https://komarev.com/ghpvc/?username=Vatsal1805&color=blueviolet&style=for-the-badge)
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 💫 About Me:
+
+## 👋 Hi, I'm Vatsal Bhavsar!
+
+I'm a **Full Stack Developer** specializing in the **MERN stack**, passionate about building scalable, user-centric web applications that solve real-world problems. Currently pursuing my B.Tech in Computer Science at Parul University, I love turning ideas into functional, high-performance digital products.
+
+### 🚀 What I Do
+
+- 💻 Build full-stack web applications using **MongoDB, Express.js, React.js, and Node.js**
+- 🤖 Integrate **AI APIs** (like Google Gemini) to create intelligent, data-driven solutions
+- 🔐 Implement secure authentication systems with **JWT** and role-based access control
+- 📱 Design responsive, modern UIs with **React.js** and **Tailwind CSS**
+- 🛠️ Develop **RESTful APIs** for seamless backend communication
+- 🏗️ Apply **Object-Oriented Programming** principles and **Data Structures & Algorithms** to write efficient code
+- 🔄 Practice **Agile methodologies** and maintain clean code with **version control** (Git/GitHub)
+- 🎯 Focus on **API security**, **system design**, and **software architecture** best practices
+
+### 🌱 Currently Exploring
+
+- Advanced system design patterns and microservices architecture
+- Cloud deployment and DevOps practices (CI/CD pipelines)
+- Performance optimization and code profiling techniques
+- AI/ML integration in web applications
+- Test-driven development (TDD) and software testing frameworks
+
+### 💡 Fun Fact
+
+I believe great code is not just functional—it's clean, maintainable, and scalable. When I'm not coding, I'm probably exploring new tech trends or working on my next project idea!
+
+### 📫 Let's Connect!
+
+<p align="center">
+  <a href="https://linkedin.com/in/vatsal-bhavsar-3b30092a7">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://my-portfolio1-lemon.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="mailto:vatsalbhavsar2011@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vatsal-bhavsar-3b30092a7) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vatsalbhavsar2011@gmail.com) 
+
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+### 🎯 Social Media Content Analyzer
+**AI-powered platform for analyzing social media content with sentiment analysis & engagement insights**
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://social-media-analyzer-three.vercel.app) [![GitHub](https://img.shields.io/badge/View-Code-black?style=for-the-badge&logo=github)](https://github.com/Vatsal1805)
+
+🔹 Built with MERN Stack + Google Gemini AI API + Tesseract.js  
+🔹 OCR text extraction & PDF parsing for multi-format analysis  
+🔹 RESTful APIs deployed on Vercel with MongoDB Atlas
+
+---
+
+### 🏠 Home Utility System
+**Full-stack home service booking platform with JWT authentication & role-based dashboards**
+
+[![GitHub](https://img.shields.io/badge/View-Code-black?style=for-the-badge&logo=github)](https://github.com/Vatsal1805)
+
+🔹 JWT authentication with role-based access control  
+🔹 Real-time booking updates using MERN stack  
+🔹 Responsive UI with Tailwind CSS
+
+---
+
+### 🍔 Zomato-Reel
+**TikTok-style vertical feed for food discovery with seamless video browsing**
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel)](https://zomato-reel-sepia.vercel.app/) [![GitHub](https://img.shields.io/badge/View-Code-black?style=for-the-badge&logo=github)](https://github.com/Vatsal1805)
+
+🔹 Video uploads with Multer & ImageKit cloud storage  
+🔹 RESTful APIs for users, food items & video management  
+🔹 Smooth, responsive UI across all devices
+
+</div>
+
+---
+
+# 📊 GitHub Stats:
+<div align="center">
+  
+![](https://github-readme-stats.vercel.app/api?username=Vatsal1805&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+
+![](https://nirzak-streak-stats.vercel.app/?user=Vatsal1805&theme=dark&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Vatsal1805&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+</div>
+
+---
+
+### 📈 Activity Graph
+[![Vatsal's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Vatsal1805&theme=react-dark)](https://github.com/Vatsal1805)
+
+---
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Vatsal1805&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+---
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+---
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Vatsal1805&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
+---
+
+
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
