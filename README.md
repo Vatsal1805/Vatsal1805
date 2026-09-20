@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;MERN+Stack+Specialist;AI+Integration+Enthusiast;Problem+Solver" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=500&lines=Co-Founder%2C+Converge+Digitals;Full+Stack+Developer+(MERN);AI+Engineering+in+Progress;Building+Aradhya+%26+Converge+Reviews" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -12,30 +12,35 @@
 
 ## 👋 Hi, I'm Vatsal Bhavsar!
 
-I'm a **Full Stack Developer** specializing in the **MERN stack**, passionate about building scalable, user-centric web applications that solve real-world problems. Currently pursuing my B.Tech in Computer Science at Parul University, I love turning ideas into functional, high-performance digital products.
+I'm a **Full Stack Developer** and **Co-Founder of Converge Digitals**, a full-cycle digital growth agency covering web development, branding, social media, performance marketing, and AI automation. I lead web development and creative research there, building on the **MERN stack** while pivoting into **AI Engineering** as a parallel track.
+
+I hold a **B.Tech in Computer Science from Parul University (2026)**.
 
 ### 🚀 What I Do
 
 - 💻 Build full-stack web applications using **MongoDB, Express.js, React.js, and Node.js**
-- 🤖 Integrate **AI APIs** (like Google Gemini) to create intelligent, data-driven solutions
+- 🏢 Lead web development for **Converge Digitals**, shipping client sites and internal products
+- 🤖 Design and ship AI-powered products, including a multi-tenant SaaS review-generation platform (**Next.js, Supabase, Gemini Flash, Razorpay Subscriptions**)
 - 🔐 Implement secure authentication systems with **JWT** and role-based access control
 - 📱 Design responsive, modern UIs with **React.js** and **Tailwind CSS**
 - 🛠️ Develop **RESTful APIs** for seamless backend communication
-- 🏗️ Apply **Object-Oriented Programming** principles and **Data Structures & Algorithms** to write efficient code
-- 🔄 Practice **Agile methodologies** and maintain clean code with **version control** (Git/GitHub)
 - 🎯 Focus on **API security**, **system design**, and **software architecture** best practices
 
 ### 🌱 Currently Exploring
 
+- **AI Engineering**: LLM APIs, agent architectures, and tool-calling systems
+- Agentic AI frameworks (LangChain, MCP, OCI enterprise deployment)
 - Advanced system design patterns and microservices architecture
-- Cloud deployment and DevOps practices (CI/CD pipelines)
-- Performance optimization and code profiling techniques
-- AI/ML integration in web applications
-- Test-driven development (TDD) and software testing frameworks
+- AI/ML integration in production web applications
+
+### 🎓 Certifications
+
+- AWS Certified AI Practitioner (AIF-C01)
+- Oracle Agentic AI Foundations Associate
 
 ### 💡 Fun Fact
 
-I believe great code is not just functional—it's clean, maintainable, and scalable. When I'm not coding, I'm probably exploring new tech trends or working on my next project idea!
+I believe great code is not just functional — it's clean, maintainable, and scalable. Outside of building Converge Digitals, I'm usually deep in AI engineering coursework or shaping the next product idea.
 
 ### 📫 Let's Connect!
 
@@ -43,7 +48,7 @@ I believe great code is not just functional—it's clean, maintainable, and scal
   <a href="https://linkedin.com/in/vatsal-bhavsar-3b30092a7">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://my-portfolio1-lemon.vercel.app">
+  <a href="https://vatsal-portfolio-fawn.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="mailto:vatsalbhavsar2011@gmail.com">
@@ -57,13 +62,22 @@ I believe great code is not just functional—it's clean, maintainable, and scal
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vatsal-bhavsar-3b30092a7) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vatsalbhavsar2011@gmail.com) 
 
 # 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
 <div align="center">
+
+### ⭐ Converge Reviews
+**Multi-tenant SaaS review-generation platform — Converge Digitals' flagship product**
+
+🔹 Built with Next.js, Supabase, Gemini Flash & Razorpay Subscriptions  
+🔹 Multi-tenant architecture for agency and client-facing dashboards  
+🔹 AI-assisted review generation and management workflows
+
+---
 
 ### 🎯 Social Media Content Analyzer
 **AI-powered platform for analyzing social media content with sentiment analysis & engagement insights**
@@ -132,7 +146,5 @@ I believe great code is not just functional—it's clean, maintainable, and scal
 ![](https://github-contributor-stats.vercel.app/api?username=Vatsal1805&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-
-
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
