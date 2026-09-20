@@ -127,23 +127,19 @@ I believe great code is not just functional — it's clean, maintainable, and sc
 
 ---
 
-### 📈 Activity Graph
-[![Vatsal's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Vatsal1805&theme=react-dark)](https://github.com/Vatsal1805)
-
----
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Vatsal1805&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
----
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Vatsal1805&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### 🐍 Contribution Snake
+
+<!-- One-time setup needed: this pulls from your own repo, not a third-party server, so it won't go down like the widgets above.
+     1. Create a public repo named exactly "Vatsal1805" if it doesn't already exist as your profile repo (it does, since this is that repo).
+     2. Add a workflow file at .github/workflows/snake.yml (template: https://github.com/Platane/snk#-workflow)
+     3. It will generate an SVG on an "output" branch — the image tag below points to that branch. -->
+
+![](https://raw.githubusercontent.com/Vatsal1805/Vatsal1805/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
